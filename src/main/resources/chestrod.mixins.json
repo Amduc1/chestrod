@@ -1,0 +1,1 @@
+{"required":true,"package":"dev.chestrod.mixin","compatibilityLevel":"JAVA_17","mixins":["BobberMixin","BobberAccessor"],"client":["BobberRendererMixin"],"injectors":{"defaultRequire":1}}
